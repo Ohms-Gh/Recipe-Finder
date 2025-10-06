@@ -1,48 +1,29 @@
-Recipe Finder
+# Recipe Finder (React + Tailwind + Vite)
 
-A simple and useful web app built with HTML, CSS, and JavaScript. Recipe Finder lets users search for recipes, view details, save favorites, and build a shopping list — all in a clean, responsive interface.
+A small React app that searches TheMealDB and shows details per recipe. Files are separated into components. Tailwind CSS is used for styling.
 
-Features
+## Setup
 
-🔍 Search recipes by name or ingredient
+1. Install dependencies
 
-📖 View full recipe details (ingredients & instructions)
+```bash
+npm install
+```
 
-⭐ Save and manage favorite recipes
+2. Run development server
 
-🛒 Build a shopping list from selected recipes
+```bash
+npm run dev
+```
 
-💾 Data persistence using localStorage
+3. Build for production
 
-📱 Mobile-first, responsive design
+```bash
+npm run build
+```
 
-Tech Stack
-
-HTML, CSS (Flexbox/Grid), JavaScript (ES6)
-
-API with fallback recipes.json
-
-Pages
-
-Login & Signup
-
-Home
-
-Favorites
-
-Shopping List  / Search
-
-About
-
-Setup
-
-Clone this repository
-
-Open index.html in your browser
-
-Add an API key in js/api.js, or use the fallback recipes.json
-
-Status
-
-✅ Core features complete
-🚀 Future improvements: filters, pagination, offline mode
+## Notes
+- This project uses TheMealDB free API (no key required).
+- Favorites are stored in `localStorage` under the key `rf_favs_v1`.
+- The code is purposely split into small components (SearchBar, RecipeList, RecipeCard, RecipeDetails).
+- To deploy: build then deploy the `dist` folder to Vercel / Netlify.
