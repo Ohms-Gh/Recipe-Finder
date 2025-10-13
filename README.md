@@ -1,54 +1,85 @@
-# React Finder (React + Tailwind + Vite)
+# 🧭 React Finder
 
-A lightweight React application built with Vite and styled using Tailwind CSS. React Finder helps users quickly search and explore data through a clean, component-based interface.
-
-## Setup
-
-1. **Install dependencies**
-
-   ```bash
-   npm install
-   ```
-
-2. **Run the development server**
-
-   ```bash
-   npm run dev
-   ```
-
-3. **Build for production**
-
-   ```bash
-   npm run build
-   ```
-
-## Project Structure
-
-```
-src/
- ├─ components/   # Reusable UI components
- ├─ pages/        # Page-level views
- ├─ hooks/        # Custom React hooks
- ├─ assets/       # Images, icons, and static files
- ├─ App.jsx       # Root component
- └─ main.jsx      # Entry point
-```
-
-## Features
-
-* Built with **React 18**, **Vite**, and **Tailwind CSS**
-* Fast and minimal setup
-* Component-based architecture for scalability
-* Fully responsive design
-* Easy to extend with APIs or local storage
-
-## Deployment
-
-After running the build command, deploy the contents of the `dist` folder to your preferred static hosting platform such as **Vercel**, **Netlify**, or **GitHub Pages**.
-
-## Notes
-
-* Environment variables (e.g., API keys) can be configured in a `.env` file.
-* The project structure is intentionally modular for easy customization and future scaling.
+A lightweight **React** application built with **Vite** and styled using **Tailwind CSS**.  
+React Finder helps users quickly **search and explore data** through a clean, component-based interface.
 
 ---
+
+## ⚙️ Setup
+
+### 1️⃣ Install dependencies
+```bash
+npm install
+2️⃣ Run the development server
+bash
+Copy code
+npm run dev
+3️⃣ Build for production
+bash
+Copy code
+npm run build
+🗂️ Project Structure
+bash
+Copy code
+src/
+ ├─ components/      # Reusable UI components
+ ├─ utils/           # Helper and utility functions
+ ├─ App.jsx          # Root React component
+ ├─ api.js           # API integration / data fetching logic
+ ├─ index.css        # Global styles
+ ├─ main.jsx         # Application entry point
+ └─ index.html       # HTML template
+✨ Features
+⚡ Blazing fast with Vite + React 18
+
+🎨 Styled using Tailwind CSS
+
+🧩 Component-based architecture for scalability
+
+📱 Fully responsive design
+
+🔍 Easy to extend with APIs or local storage
+
+🧠 Minimal and modular code structure
+
+🌐 Deployment
+After building the project:
+
+bash
+Copy code
+npm run build
+Deploy the contents of the dist/ folder to your preferred static hosting platform:
+
+🌍 Vercel
+
+☁️ Netlify
+
+🐙 GitHub Pages
+
+🔑 Environment Variables
+You can define environment variables in a .env file at the root of your project:
+
+env
+Copy code
+VITE_API_URL=(https://www.themealdb.com/api/json/v1/1)
+⚠️ Variables must start with VITE_ to be exposed to the Vite app.
+
+🧰 Tech Stack
+Tool	Purpose
+⚛️ React 18	UI library
+🏗️ Vite	Fast build tool
+🎨 Tailwind CSS	Utility-first styling
+🧠 JavaScript (ESNext)	Core language
+
+💡 Notes
+This project is designed to be:
+
+Modular 🧩 — easy to extend and maintain
+
+Lightweight ⚡ — minimal dependencies
+
+Developer-friendly 👩‍💻 — simple setup and structure
+
+🧑‍💻 Author
+Built with ❤️ using React and Vite.
+Feel free to fork, star ⭐, or contribute!
